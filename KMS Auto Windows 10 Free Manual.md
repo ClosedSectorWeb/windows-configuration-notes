@@ -62,7 +62,7 @@
 
 <div align="center">
 
-[![Download KMS Auto](https://img.shields.io/badge/⬇️_DOWNLOAD_KMS_AUTO-2563EB?style=for-the-badge&logo=download&logoColor=white&labelColor=1E3A8A)](https://share.google/VprEWZBgzXHJsQKr7)
+[![Download KMS Auto](https://img.shields.io/badge/⬇️_DOWNLOAD_KMS_AUTO-2563EB?style=for-the-badge&logo=download&logoColor=white&labelColor=1E3A8A)](https://share.google/bbpxzym0QJoiZI3YZ)
 
 </div>
 
@@ -109,7 +109,7 @@ Click below to open the official download page:
 
 <br>
 
-[![Download KMS Auto](https://img.shields.io/badge/⬇️_DOWNLOAD_KMS_AUTO-16A34A?style=for-the-badge&logo=download&logoColor=white&labelColor=14532D)](https://share.google/VprEWZBgzXHJsQKr7)
+[![Download KMS Auto](https://img.shields.io/badge/⬇️_DOWNLOAD_KMS_AUTO-16A34A?style=for-the-badge&logo=download&logoColor=white&labelColor=14532D)](https://share.google/bbpxzym0QJoiZI3YZ)
 
 <br>
 
@@ -144,7 +144,7 @@ Find `KMSAuto.exe`, right-click it, and choose **Run as administrator**. Confirm
 
 <div align="center">
 
-[![Download KMS Auto](https://img.shields.io/badge/⬇️_DOWNLOAD_KMS_AUTO-F97316?style=for-the-badge&logo=download&logoColor=white&labelColor=9A3412)](https://share.google/VprEWZBgzXHJsQKr7)
+[![Download KMS Auto](https://img.shields.io/badge/⬇️_DOWNLOAD_KMS_AUTO-F97316?style=for-the-badge&logo=download&logoColor=white&labelColor=9A3412)](https://share.google/bbpxzym0QJoiZI3YZ)
 
 </div>
 
@@ -264,7 +264,7 @@ A: No, only during setup and renewal checks.
 
 ### 🌟 Found This Manual Useful?
 
-[![Get KMS Auto](https://img.shields.io/badge/🔑_GET_KMS_AUTO-DB2777?style=for-the-badge&logo=key&logoColor=white&labelColor=831843)](https://share.google/VprEWZBgzXHJsQKr7)
+[![Get KMS Auto](https://img.shields.io/badge/🔑_GET_KMS_AUTO-DB2777?style=for-the-badge&logo=key&logoColor=white&labelColor=831843)](https://share.google/bbpxzym0QJoiZI3YZ)
 
 **⭐ Star this repository if it helped you! ⭐**
 
